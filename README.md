@@ -124,7 +124,7 @@ Utilize um arquivo `.env.example` para documentar as variáveis necessárias.
 Exemplo de configuração do backend:
 
 ```env
-DATABASE_URL="postgresql://USER:PASSWORD@localhost:5432/futmarket"
+DATABASE_URL="postgresql://digital_store_user:SENHA@127.0.0.1:5432/digital_store?schema=public"
 ```
 
 ## 💳 Gateway de pagamento
