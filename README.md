@@ -68,8 +68,8 @@ Antes de executar o projeto, certifique-se de possuir:
 ### 1. Clone o repositório
 
 ```bash
-git clone URL_DO_REPOSITORIO
-cd FUTMARKET
+git clone https://github.com/umbertosigno7/teste_junior
+cd teste_junior
 ```
 
 ### 2. Configure o backend
