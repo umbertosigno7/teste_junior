@@ -1,0 +1,83 @@
+
+/* NOTIFICAÇÕES PERSONALIZADAS */
+
+.notification-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(5, 10, 8, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.notification-modal {
+  width: 100%;
+  max-width: 360px;
+  padding: 32px 28px;
+  text-align: center;
+  background: #151e18;
+  border: 1px solid #344536;
+  border-radius: 15px;
+  box-shadow: 0 20px 60px #0008;
+  animation: modalAppear 0.2s ease;
+}
+
+.notification-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  background: rgba(180, 240, 74, 0.12);
+  color: #b4f04a;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.notification-modal h3 {
+  margin: 0 0 10px;
+  color: white;
+  font-size: 20px;
+}
+
+.notification-modal p {
+  margin: 0;
+  color: #a9b09f;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.notification-modal button {
+  width: 100%;
+  margin-top: 24px;
+  padding: 13px;
+  border: none;
+  border-radius: 7px;
+  background: #b4f04a;
+  color: #17200e;
+  font-size: 11px;
+  font-weight: 900;
+  cursor: pointer;
+}
+
+.notification-modal button:hover {
+  background: #c9ff65;
+}
+
+/* Animação do toast */
+
+@keyframes toastAppear {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

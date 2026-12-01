@@ -1,0 +1,112 @@
+
+.payment-modal {
+  max-width: 450px;
+  width: 90%;
+}
+
+.pix-code {
+  width: 100%;
+  margin: 15px 0;
+}
+
+.pix-code textarea {
+  width: 100%;
+  resize: none;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  color: #222;
+  background: #f5f5f5;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.pix-code button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 13px;
+  background: #168348;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.checkout-button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.payment-dev-warning {
+  width: 100%;
+  margin: 18px 0;
+  padding: 14px;
+  border: 1px solid rgba(234, 179, 8, 0.4);
+  border-radius: 10px;
+  background: rgba(234, 179, 8, 0.08);
+  text-align: left;
+}
+
+.payment-dev-warning strong {
+  display: block;
+  color: #eab308;
+  margin-bottom: 6px;
+}
+
+.payment-dev-warning p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.payment-simulation-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.payment-simulation-actions button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.payment-approve-button {
+  background: #168348;
+  color: white;
+}
+
+.payment-approve-button:hover {
+  background: #116b3a;
+}
+
+.payment-decline-button {
+  background: #b83232;
+  color: white;
+}
+
+.payment-decline-button:hover {
+  background: #922626;
+}
+
+.payment-simulation-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.payment-result-success {
+  color: #20a45e;
+  font-weight: 700;
+}
+
+.payment-result-error {
+  color: #e05252;
+  font-weight: 700;
+}

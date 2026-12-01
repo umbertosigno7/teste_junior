@@ -1,0 +1,124 @@
+
+/* MEUS PEDIDOS */
+
+.orders-modal {
+  max-width: 650px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-height: 55vh;
+  overflow-y: auto;
+  padding: 5px 3px 15px;
+}
+
+.order-card {
+  padding: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.order-card-header div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.order-card-header strong {
+  color: #fff;
+}
+
+.order-card-header small,
+.order-item small {
+  color: #aaa;
+  font-size: 12px;
+}
+
+.order-status {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ddd;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.order-status.paid,
+.order-status.approved {
+  background: rgba(32, 164, 94, 0.15);
+  color: #20a45e;
+}
+
+.order-status.pending {
+  background: rgba(230, 170, 40, 0.15);
+  color: #e6aa28;
+}
+
+.order-status.failed,
+.order-status.cancelled,
+.order-status.expired {
+  background: rgba(220, 70, 70, 0.15);
+  color: #e45c5c;
+}
+
+.order-card-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 14px 0;
+}
+
+.order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  color: #eee;
+}
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 13px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ccc;
+}
+
+.order-card-footer strong {
+  color: #20a45e;
+  font-size: 18px;
+}
+
+.orders-modal .cart-continue-button {
+  margin-top: 15px;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+  .orders-modal {
+    width: 95%;
+    padding: 18px;
+  }
+
+  .order-card {
+    padding: 13px;
+  }
+
+  .order-card-header {
+    flex-direction: column;
+  }
+}
